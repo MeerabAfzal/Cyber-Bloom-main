@@ -1,0 +1,41 @@
+﻿[L]ibrary/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+
+# Visual Studio / Rider / VSCode
+.vscode/
+.vs/
+.idea/
+
+# Unity generated
+sysinfo.txt
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle / Android
+.gradle/
+local.properties
+
+# Packages cache
+Packages/com.unity.package-manager/*/Tests/**
+
+# Optional: large build folders (track with LFS instead if needed)
+Build/
+Builds/
